@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message For You 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sparkles Container -->
+    <div class="sparkles-container"></div>
+
+    <!-- Name Input Section -->
+    <section id="nameInput" class="page active">
+        <div class="content">
+            <div class="welcome-container">
+                <h1 class="welcome-title">I have something special to share with you</h1>
+                <p class="welcome-subtitle">Please enter your name to begin</p>
+                <div class="input-group">
+                    <input type="text" id="nameField" placeholder="Your name..." class="name-input" maxlength="30">
+                    <button id="startSurvey" class="start-btn">Start Journey</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Survey Questions Section -->
+    <section id="survey" class="page">
+        <div class="content">
+            <h2 class="section-title">A Few Questions For You</h2>
+            <div class="survey-container">
+                <div class="question-card active" data-question="1">
+                    <h3>Kapag nagka-superpowers ka, ano pipiliin mo?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="power-fly">Lumipad para tipid sa pamasahe</button>
+                        <button class="option-btn" data-answer="power-invisible">Maging invisible para makinig ng chismis</button>
+                        <button class="option-btn" data-answer="power-teleport">Teleport para walang traffic</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="2">
+                    <h3>Pineapple sa pizza, yes or no?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="pizza-yes">Yes, adventurous ako!</button>
+                        <button class="option-btn" data-answer="pizza-no">No, kadiri!</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="3">
+                    <h3>Kung gulay ka, ano ka?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="veg-corn">Mais na laging nasa kanto</button>
+                        <button class="option-btn" data-answer="veg-potato">Patatas kasi bagay sa lahat</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="4">
+                    <h3>Anong mas pipiliin mo: 1M pesos o jowa na gwapo pero ghoster?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="money">1M pesos syempre!</button>
+                        <button class="option-btn" data-answer="jowa">Jowa na lang kahit masakit</button>
+                        <button class="option-btn" data-answer="both">Both kasi ambisyosa ako!</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="5">
+                    <h3>Kapag naging pusa ako, aamponin mo ba ako o 'shoo' agad?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="cat-adopt">Aamponin kita syempre!</button>
+                        <button class="option-btn" data-answer="cat-shoo">Shoo! Lumayas ka!</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="6">
+                    <h3>Coffee date or late night talks?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="coffee">Coffee date</button>
+                        <button class="option-btn" data-answer="latenight">Late night talks</button>
+                        <button class="option-btn" data-answer="both-date">Both</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="7">
+                    <h3>Ano mas mabilis? WiFi niyo o tibok ng puso ko pag nagchat ka?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="wifi">WiFi namin, 5G na!</button>
+                        <button class="option-btn" data-answer="heartbeat">Tibok ng puso mo, kilig yarn?!</button>
+                        <button class="option-btn" data-answer="same">Same lang, parehong mabagal</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="8">
+                    <h3>May hinihintay ka bang tao ngayon?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="waiting-yes">Oo, sana dumating na</button>
+                        <button class="option-btn" data-answer="waiting-no">Wala naman</button>
+                        <button class="option-btn" data-answer="waiting-secret">Secret, baka malaman niya</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="9">
+                    <h3>Ready ka ba pumasok sa relationship kung tama yung tao?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="ready-yes">Oo, handa na ko!</button>
+                        <button class="option-btn" data-answer="ready-no">Hindi pa, takot pa ako</button>
+                        <button class="option-btn" data-answer="ready-depends">Depende kung sino</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="10">
+                    <h3>Ano yung small things na naa-appreciate mo sa isang tao?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="small-kind">Small acts of kindness</button>
+                        <button class="option-btn" data-answer="good-morning">Good morning/night messages</button>
+                        <button class="option-btn" data-answer="listening">Yung attentive na nakikinig</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="11">
+                    <h3>What if may someone na gustong umamin sayo… anong gusto mong marinig?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="simple-lang">Simple lang at totoo</button>
+                        <button class="option-btn" data-answer="effort">Effort at grand gesture</button>
+                        <button class="option-btn" data-answer="letter">Love letter old school vibes</button>
+                    </div>
+                </div>
+                <div class="question-card" data-question="12">
+                    <h3>Pwede bang umamin through multiple choice?</h3>
+                    <div class="answer-options">
+                        <button class="option-btn" data-answer="choice-a">A. Oo</button>
+                        <button class="option-btn" data-answer="choice-b">B. Yes</button>
+                        <button class="option-btn" data-answer="choice-c">C. Sige na nga</button>
+                        <button class="option-btn" data-answer="choice-d">D. Lahat ng nasa taas</button>
+                    </div>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reveal Section - The Choice -->
+    <section id="reveal" class="page">
+        <div class="content">
+            <div class="reveal-container">
+                <div class="mystery-box" id="mysteryBox">
+                    <div class="box-lid" id="boxLid">
+                        <span class="box-icon">💝</span>
+                    </div>
+                    <div class="box-body">
+                        <p class="box-text">Ready to see your results?</p>
+                        <div class="yes-no-container">
+                            <button class="yes-btn-final" id="yesBtnFinal">YES, Tell me!</button>
+                            <button class="no-btn-dodge" id="noBtnDodge">NO, I'm scared</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confession Letter Section -->
+    <section id="confession" class="page">
+        <div class="content">
+            <div class="real-letter-wrapper">
+                <div class="letter-paper" id="letterPaper" style="opacity: 0; transform: scale(0.8) rotate(-5deg);">
+                    <div class="letter-lines">
+                        <div class="letter-header-paper">
+                            <span class="dear-text">Dear</span> <span id="recipientNameLetter" class="recipient-name">My Love</span>,
+                        </div>
+                        <div class="letter-body typing-text" id="letterText"></div>
+                        <div class="letter-closing" id="letterClosing" style="display: none;">
+                            <p>Forever enchanted by you,</p>
+                            <p class="signature-name">From Koy</p>
+                        </div>
+                    </div>
+                    <div class="wax-seal" id="waxSeal" style="display: none;">💝</div>
+                </div>
+            </div>
+            <div class="choice-buttons" id="choiceButtons" style="display: none; margin-top: 40px;">
+                <button id="yesBtn" class="choice-btn yes-btn">YES</button>
+                <button id="noBtn" class="choice-btn no-btn">NO</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Message Section -->
+    <section id="finalMessage" class="page">
+        <div class="content">
+            <h2 class="final-title">You just made me the happiest person alive 💖</h2>
+            <div class="final-animation">
+                <div class="big-heart">💕</div>
+                <p class="final-text">I've been waiting to tell you that for so long...</p>
+                <div class="timer-container">
+                    <p>I've liked you for</p>
+                    <div id="countdown" class="countdown"></div>
+                </div>
+                <button id="shareBtn" class="share-btn">Share this moment</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
